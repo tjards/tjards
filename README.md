@@ -6,9 +6,16 @@
 
 ### main projects
 
+<!-- 
 | [<img src="m-a_s.png" width="120"><br/>multi-agent sim](https://github.com/tjards/multi-agent_sim) | [<img src="advML.png" width="120"><br/>adver-city ML](https://github.com/tjards/adver-city-ETL) | 
 | :-: | :-: |
 | swarming simulator for researchers | machine vision in adverse weather | 
+-->
+
+
+| [<img src="m-a_s.png" width="120"><br/>multi-agent sim](https://github.com/tjards/multi-agent_sim) | [<img src="advML.png" width="120"><br/>adver-city ML](https://github.com/tjards/adver-city-ETL) | [<img src="topoth.png" width="120"><br/>](https://topothesis.org/) |
+| :-: | :-: | :-: |
+| swarming simulator for researchers | machine vision in adverse weather | research visualization
 
 <!-- 
 | [<img src="m-a_s.png" width="120"><br/>multi-agent sim](https://github.com/tjards/multi-agent_sim) | [<img src="advML.png" width="120"><br/>adver-city ML](https://github.com/tjards/adver-city-ETL) | [<img src="nMPC.jpeg" width="100"><br/>Nuanced MPC](https://github.com/tjards/nuanced_mpc) |
